@@ -14,6 +14,8 @@ The bonds table will store information about government bonds available on the V
 | bond_type | VARCHAR(30) | NOT NULL; allowed values: GOVERNMENT_BOND, TREASURY_BILL, SDL |
 | coupon_rate | NUMERIC(7,4) | Optional; NULL for Treasury Bills because coupon rate is not applicable. Must be greater than or equal to zero when provided. |
 | face_value | NUMERIC(18,2) | NOT NULL; must be greater than zero |
+| market_price | NUMERIC(18,2) | Required; current price in INR for one bond unit; greater than zero |
+| minimum_purchase_amount | NUMERIC(18,2) | Required; smallest total investment in INR; greater than zero |
 | issue_date | DATE | NOT NULL |
 | maturity_date | DATE | NOT NULL; must be later than issue_date |
 
@@ -29,7 +31,8 @@ The bonds table will store information about government bonds available on the V
 8. Face value must always be greater than zero.
 9. Maturity date must always be later than issue date.
 10. Face value must always be explicitly supplied; no default value will be used.
-
+11. market_price is the current INR price for one bond unit, using the same unit represented by face_value.
+12. minimum_purchase_amount is the smallest total INR amount needed for this bond to qualify for a recommendation.
 ## Open Questions
 
 - Are any additional fields required by the project roadmap?

@@ -32,3 +32,12 @@ not completing purchases.
 
 The team still needs to agree how qualifying bonds should be ordered.
 Do not assume a ranking rule until the team decides one.
+
+## Recommendation results
+
+Return every bond where `amount_to_invest >= minimum_purchase_amount`.
+Order qualifying bonds by priority. The team still needs to decide the priority
+rules. No fixed result limit has been decided.
+
+Listing recommended bonds does not automatically compare them. Bond comparison
+is a separate feature.

@@ -128,6 +128,6 @@ Possible error:
 
 ## Scope
 
-These endpoints cover accounts, recommendations, bond search, and bond details. In version 1, the recommendation screen shows up to two bonds for the user to review and compare. There is no separate comparison endpoint in this draft.
+These endpoints cover accounts, recommendations, bond search, and bond details.The recommendation endpoint returns every qualifying bond in priority order, with no fixed result limit. The priority rules remain to be decided. Bond comparison is a separate feature and is not part of the recommendation response.
 
 Vestra does not buy or sell bonds, and it does not create a portfolio.
